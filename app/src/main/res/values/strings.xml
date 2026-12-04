@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glyph GIF Rotator</string>
+
+    <string name="section_matrix">Glyph Matrix</string>
+    <string name="main_title">Glyph Rotator</string>
+    <string name="main_subtitle">Your GIFs on the Glyph Matrix. A new one every minute, locked or unlocked.</string>
+
+    <string name="label_rotation_switch">Rotation</string>
+    <string name="status_on">Active · new GIF every minute</string>
+    <string name="status_off">Off</string>
+    <string name="button_turn_off_now">Turn off</string>
+    <string name="button_refresh">Refresh</string>
+    <string name="button_fix_battery">Remove battery restriction</string>
+    <string name="battery_warning">Android may kill the app in the background and stop the rotation while you sleep. Remove the battery restriction to prevent it.</string>
+
+    <string name="section_settings">Settings</string>
+    <string name="label_interval">Change GIF every</string>
+    <string name="label_brightness">Brightness</string>
+    <string name="label_fps">Max frame rate</string>
+    <string name="value_seconds">%1$d s</string>
+    <string name="value_minutes">%1$d min</string>
+    <string name="value_percent">%1$d %%</string>
+    <string name="value_fps">%1$d fps</string>
+    <string name="value_fps_original">Original</string>
+    <string name="label_frame_cache">Frame cache (experimental)</string>
+    <string name="frame_cache_hint">Reuses prepared frames instead of rebuilding them every time, which may use less CPU. If the Matrix goes black or glitches, turn it off.</string>
+    <string name="label_low_power">Low-power CPU mode (experimental)</string>
+    <string name="low_power_hint">Runs the animation at background priority, which usually keeps it on the phone\'s efficient CPU cores. Same animation, less energy. If it stutters, turn it off.</string>
+    <string name="settings_hint">Lower brightness and a lower frame rate use less battery. \"Original\" keeps each GIF at its own speed.</string>
+    <string name="button_next_gif">Next GIF</string>
+    <string name="toast_next_needs_rotation">Turn rotation on first.</string>
+    <string name="notification_action_next">Next GIF</string>
+    <string name="content_desc_gif_enabled">Include this GIF in the rotation</string>
+
+    <string name="button_create_text">Create scrolling text</string>
+    <string name="dialog_text_title">Scrolling text</string>
+    <string name="dialog_text_hint">Your text</string>
+    <string name="dialog_text_note">Letters with accents are drawn without them (č becomes c).</string>
+    <string name="dialog_create">Create</string>
+    <string name="label_text_size">Size</string>
+    <string name="label_text_speed">Speed</string>
+    <string name="text_size_small">Small</string>
+    <string name="text_size_medium">Medium</string>
+    <string name="text_size_large">Large</string>
+    <string name="text_speed_slow">Slow</string>
+    <string name="text_speed_normal">Normal</string>
+    <string name="text_speed_fast">Fast</string>
+    <string name="text_speed_very_fast">Very fast</string>
+    <string name="toast_text_empty">Type some text first.</string>
+    <string name="toast_text_added">Added \"%1$s\"</string>
+
+    <string name="section_backup">Backup</string>
+    <string name="button_export">Export</string>
+    <string name="button_import">Import</string>
+    <string name="backup_hint">Saves your GIFs, scrolling texts and settings into one file. Importing adds the GIFs from the file to your list and applies its settings.</string>
+    <string name="toast_export_done">Backup saved (%1$d items).</string>
+    <string name="toast_export_failed">Could not save the backup.</string>
+    <string name="toast_import_done">Imported %1$d items.</string>
+    <string name="toast_import_skipped">Imported %1$d items, %2$d could not be restored.</string>
+    <string name="toast_import_failed">That file is not a valid backup.</string>
+
+    <string name="section_designs">GIFs</string>
+    <string name="button_add_gif">Add GIFs or images</string>
+    <string name="empty_state">Nothing here yet.\nTap \"Add GIFs or images\" to start.</string>
+    <string name="content_desc_gif_preview">GIF or image preview</string>
+    <string name="content_desc_remove_gif">Remove this GIF or image</string>
+
+    <string name="toast_refreshed">State updated.</string>
+    <string name="toast_preview_showing">Showing %1$s on the Matrix…</string>
+    <string name="toast_preview_needs_rotation">Turn rotation on to preview designs on the Matrix.</string>
+    <string name="toast_battery_already_ok">The app is already free of battery restrictions.</string>
+    <string name="toast_add_gif_first">Add and switch on at least one GIF or image before turning rotation on.</string>
+    <string name="toast_rotation_disabled_no_gifs">Rotation turned off: no GIFs or images left in the list.</string>
+    <string name="toast_matrix_busy">Another Glyph app is using the Matrix right now.</string>
+    <string name="toast_unsupported_device">This device doesn\'t have a compatible Glyph Matrix.</string>
+    <string name="toast_request_notification_access">To step aside while a notification animation plays, grant this app notification access.</string>
+
+    <string name="notification_channel_name">Glyph Matrix rotation</string>
+    <string name="notification_channel_description">Shows that the Glyph Matrix GIF rotation is running in the background.</string>
+    <string name="notification_title">Glyph Rotator is running</string>
+    <string name="notification_text">Changing the Glyph Matrix design every minute.</string>
+
+    <plurals name="label_gif_count">
+        <item quantity="one">%d GIF</item>
+        <item quantity="other">%d GIFs</item>
+    </plurals>
+
+    <plurals name="toast_gifs_purged">
+        <item quantity="one">Removed %d design that could no longer be opened (happens after reinstalling)</item>
+        <item quantity="other">Removed %d designs that could no longer be opened (happens after reinstalling)</item>
+    </plurals>
+</resources>

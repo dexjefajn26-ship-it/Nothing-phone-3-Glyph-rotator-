@@ -1,0 +1,15 @@
+Glyph GIF Rotator is released under the MIT License (see LICENSE).
+
+Third-party components
+----------------------
+
+Nothing Glyph Matrix SDK
+Copyright (c) Nothing Technology Limited
+Used as a dependency. It is not redistributed in this repository.
+
+Doto (dot-matrix typeface) and Space Mono
+Both are licensed under the SIL Open Font License 1.1.
+See licenses/OFL-Doto.txt and licenses/OFL-SpaceMono.txt.
+
+luma.core (legacy pixel font data used for the scrolling text)
+Copyright (c) 2017-2021 Richard Hull and contributors, MIT License.

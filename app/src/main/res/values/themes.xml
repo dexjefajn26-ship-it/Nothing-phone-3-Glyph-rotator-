@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Dialogs: same language as the rest. Black, very round corners, a hairline border. -->
+    <style name="Nothing.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+        <item name="colorSurface">@color/glyph_card</item>
+        <item name="colorOnSurface">@color/glyph_white</item>
+        <item name="android:textColorPrimary">@color/glyph_white</item>
+        <item name="android:textColorSecondary">@color/glyph_grey</item>
+        <item name="colorPrimary">@color/glyph_white</item>
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Nothing.Dialog.Title</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Nothing.Dialog.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Nothing.Dialog.Button</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Nothing.Dialog.Button</item>
+    </style>
+
+    <style name="Nothing.Dialog.Title" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textColor">@color/glyph_white</item>
+        <item name="android:fontFamily">@font/doto</item>
+        <item name="android:fontVariationSettings">"'wght' 700, 'ROND' 100"</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="Nothing.Dialog.Button" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/glyph_white</item>
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Theme.GlyphGifRotator" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="alertDialogTheme">@style/Nothing.Dialog</item>
+        <item name="materialAlertDialogTheme">@style/Nothing.Dialog</item>
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="colorPrimary">@color/glyph_red</item>
+        <item name="colorOnPrimary">@color/glyph_white</item>
+        <item name="android:colorBackground">@color/glyph_black</item>
+        <item name="colorSurface">@color/glyph_surface</item>
+        <item name="colorOnSurface">@color/glyph_white</item>
+        <item name="colorOutline">@color/glyph_divider</item>
+        <item name="android:statusBarColor">@color/glyph_black</item>
+        <item name="android:navigationBarColor">@color/glyph_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Empty base styles: dotted names inherit from them implicitly -->
+    <style name="Nothing" />
+    <style name="Nothing.Button" />
+
+    <!-- Big headline: Doto, the dot-matrix typeface, with round dots like the Glyph LEDs -->
+    <style name="Nothing.Display">
+        <item name="android:textColor">@color/glyph_white</item>
+        <item name="android:fontFamily">@font/doto</item>
+        <item name="android:fontVariationSettings">"'wght' 800, 'ROND' 100"</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Section label: mono, uppercase, wide tracking -->
+    <style name="Nothing.SectionLabel">
+        <item name="android:textColor">@color/glyph_grey</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="android:letterSpacing">0.25</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Card: hairline border on black, very round, no shadow -->
+    <style name="Nothing.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/glyph_surface</item>
+        <item name="cardCornerRadius">28dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/glyph_divider</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Dotted divider -->
+    <style name="Nothing.Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">2dp</item>
+        <item name="android:background">@drawable/divider_dotted</item>
+    </style>
+
+    <style name="Nothing.Caption">
+        <item name="android:textColor">@color/glyph_grey</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <!-- Setting row with a switch -->
+    <style name="Nothing.SwitchRow" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="android:textColor">@color/glyph_white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <!-- Primary button: white pill with black text -->
+    <style name="Nothing.Button.Filled" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/glyph_black</item>
+        <item name="backgroundTint">@color/glyph_white</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">28dp</item>
+    </style>
+
+    <!-- Secondary button: hairline outline, no fill -->
+    <style name="Nothing.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/space_mono</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/glyph_white</item>
+        <item name="strokeColor">@color/glyph_line</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">26dp</item>
+    </style>
+</resources>

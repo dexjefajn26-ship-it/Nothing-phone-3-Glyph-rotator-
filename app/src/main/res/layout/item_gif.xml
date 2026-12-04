@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="20dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginEnd="20dp"
+    app:cardBackgroundColor="@color/glyph_surface"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/glyph_divider"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/textGifIndex"
+            style="@style/Nothing.Display"
+            android:layout_width="36dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/glyph_grey"
+            android:textSize="20sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="01" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardPreview"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="6dp"
+            app:cardBackgroundColor="@color/glyph_black"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/textGifIndex"
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeWidth="0dp">
+
+            <pl.droidsonroids.gif.GifImageView
+                android:id="@+id/imageGifPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/content_desc_gif_preview"
+                android:scaleType="centerCrop" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/textGifName"
+            style="@style/Nothing.Caption"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="middle"
+            android:maxLines="2"
+            android:textColor="@color/glyph_white"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="@id/cardPreview"
+            app:layout_constraintEnd_toStartOf="@id/switchGifEnabled"
+            app:layout_constraintStart_toEndOf="@id/cardPreview"
+            app:layout_constraintTop_toTopOf="@id/cardPreview"
+            tools:text="my_animation.gif" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchGifEnabled"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/content_desc_gif_enabled"
+            app:layout_constraintBottom_toBottomOf="@id/cardPreview"
+            app:layout_constraintEnd_toStartOf="@id/buttonRemoveGif"
+            app:layout_constraintTop_toTopOf="@id/cardPreview" />
+
+        <ImageButton
+            android:id="@+id/buttonRemoveGif"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/content_desc_remove_gif"
+            android:src="@drawable/ic_close"
+            app:layout_constraintBottom_toBottomOf="@id/cardPreview"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/cardPreview"
+            app:tint="@color/glyph_grey" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
